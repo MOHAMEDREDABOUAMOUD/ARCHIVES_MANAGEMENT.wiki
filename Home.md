@@ -3,7 +3,7 @@
 * Stocker les documents dans la base de données
 * Gérer les archives
 * Gérer les employés
-* Gere les divisions
+* Gerer les divisions
 ## Stack technique
 ### langage de programmation
 * C#.NET
